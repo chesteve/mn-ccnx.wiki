@@ -1,4 +1,4 @@
-Bem-vindo a Wiki da ferramenta **Mini-CCNx**.
+Welcome to the **Mini-CCNx** wiki!
 
 ***
 
