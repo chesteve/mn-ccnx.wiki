@@ -14,13 +14,22 @@ Each node in **Mini-CCNx** will run the official implementation of CCNx. Let's g
 
 In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx). To use **Mini-CCNx** you won't need to create the init script as outlined in the prior link. But please, pay attention to the necessary pre-requisite packages, as they are, indeed, necessary.
 
+Now, to **Mini-CCNx** itself.
 
-### Obtendo e instalando o **Mini-CCNx**
-  Para instalar nativamente o **Mini-CCNx** em sua máquina UBUNTU 12.04, você deve primeiro obter o código fonte da ferramenta.
+### Downloading and installing **Mini-CCNx**
+
+ If you don't have it yet, you'll need to have _git_ installed first. In Ubuntu, that would be
+
+`sudo apt-get install git`
+
+Now, let's get the source code of **Mini-CCNx**.
+Go to your home directory and use the following command:
 
 `git clone git://github.com/carlosmscabral/mn-ccnx`
+
+As result, there will be a directory named _mn-ccnx_ in your home directory, containing all the source code.
+
 
   Em seguida, instale com:
 
 `mininet/util/install.sh -a`
-
