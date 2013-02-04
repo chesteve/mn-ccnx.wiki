@@ -2,7 +2,7 @@
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | Example | Links/Related Projects
 ***
 
-To install the **Mini-CCNx**, follow the steps below. All of then are required!
+To install the **Mini-CCNx**, follow the steps below. All of them are required!
 
 ### What equipment will I need ? 
  
