@@ -16,6 +16,11 @@ Each **Mini-CCNx** node (host or router) runs the official [_Project CCNx_](www.
 *  simple configuration with text files or GUI;
 *  FIB entries added automatically with text configuration file;
 *  sample topologies, topology generators with scripts;
+*  change link parameters such as delay, loss and bandwidth;
 *  and more!
 
-We really believe **Mini-CCNx** will be able to drive new possibilities in CCNx testing and development.
+We really believe **Mini-CCNx** will be able to drive new possibilities in CCNx testing and development in several aspects:
+* routing: with **Mini-CCNx**, it's very easy (and fast!) to build new topologies or even add dynamic link changes (links up/down). Therefore, this will be useful for those testing new routing strategies for CCN;
+* caching: because of the same reasons outlined above, it should be easy to check the behavior of dynamic caching strategies in different scenarios and topologies
+* apps: how does my content-oriented application work in a wireless link? This will be easy to test using **Mini-CCNx**'s link editor, including losses on the desired links
+
