@@ -1,7 +1,8 @@
 Welcome to the **Mini-CCNx** wiki!
 
 ***
-
+Installing Example
+***
 **Mini-CCNx** is a tool for agile prototyping of Information Centric Networks (ICN) based on the Content-Centric Network (CCN) model. 
 
 With it, you'll be able to build several CCN topologies, each with hundreds of nodes, with great agility and flexibility. These topologies can be run directly on your laptop/desktop, in a local VM or in cloud. 
