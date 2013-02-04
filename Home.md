@@ -2,8 +2,12 @@ Welcome to the **Mini-CCNx** wiki!
 
 ***
 
-O **Mini-CCNx** é uma ferramenta para prototipagem rápida para Redes Orientadas a Conteúdo (ROC's) baseadas em CCNx.
+**Mini-CCNx** is a tool for agile prototyping of Information Centric Networks (ICN) based on the Content-Centric Network (CCN) model. 
 
-Com ela, você será capaz de construir, com agilidade e flexibilidade, inúmeras topologias CCNx que podem ser executadas diretamente em uma máquina, seja ela seu laptop/desktop, uma VM ou uma máquina na nuvem. E o melhor: o código utilizado por você no **Mini-CCNx** é o mesmo código que você utilizará em uma rede real, ou seja, você estará ganhando realismo em seus testes.
+With it, you'll be able to build several CCN topologies, with hundreds of nodes, with great agility and flexibility. These topologies can be run directly on your laptop/desktop, in a local VM or in cloud. 
+And the best is: the code you run on **Mini-CCNx** is the same code that you'll use in a real network.
+This really adds a realistic behavior to your tests. 
 
-* [Instalação](Instalação)
+Each **Mini-CCNx** node (host or router) runs the official _**Project CCNx**_'s code (the daemon _ccnd_), so you'll be using the official CCN implementation.
+
+**Mini-CCNx** is a fork of the Mininet-HiFi [mininet.github.com/](mininet.github.com/) and extends it to bring it to the ICN world. **Mini-CCNx** has all the advantages of Mininet, such as Containter-Based Emulation, _cgroups_, and flexibility. 
