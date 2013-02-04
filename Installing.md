@@ -2,7 +2,7 @@
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | Example | Links/Related Projects
 ***
 
-To install the **Mini-CCNx**, follow the steps below.
+To install the **Mini-CCNx**, follow the steps below. All of then are required!
 
 ### What equipment will I need ? 
  
@@ -10,8 +10,10 @@ Basically, you'll need a laptop/desktop with a recent Linux distro (Ubuntu, Fedo
 
 ### Installing CCNx
 
-In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx). To use **Mini-CCNx** you won't need to create the init script as outlined in the prior link. 
-Atente para os pacotes que são pré-requisitos, como citados na página, pois eles são, de fato, necessários.
+Each node in **Mini-CCNx** will run the official implementation of CCNx. Let's get it.
+
+In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx). To use **Mini-CCNx** you won't need to create the init script as outlined in the prior link. But please, pay attention to the necessary pre-requisite packages, as they are, indeed, necessary.
+
 
 ### Obtendo e instalando o **Mini-CCNx**
   Para instalar nativamente o **Mini-CCNx** em sua máquina UBUNTU 12.04, você deve primeiro obter o código fonte da ferramenta.
