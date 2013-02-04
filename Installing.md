@@ -1,16 +1,17 @@
 ***
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | Example | Links/Related Projects
 ***
-Para instalar a **Mini-CCNx**, os passos abaixo devem ser seguidos.
 
-***
+To install the **Mini-CCNx**, follow the steps below.
 
-### Qual é o equipamento necessário? 
+### What equipment will I need ? 
  
-  Você precisará basicamente de um laptop ou desktop rodando uma versão recente de alguma distribuição Linux (Ubuntu, Fedora). Nós recomendamos o UBUNTU. Para esse guia, foi utilizada a distribuição _UBUNTU 12.04 LTS - 64 bits_. Você também precisará ter privilégios administrativos nessa máquina, para poder obter e instalar pacotes extras e também executar a ferramenta. 
+Basically, you'll need a laptop/desktop with a recent Linux distro (Ubuntu, Fedora). We recommend Ubuntu. For this guide, the _Ubuntu 12.04 LTS_ was used. Also, note that you'll need administrative privileges in order to download and install extra packages and also to execute **Mini-CCNx**.
 
-### Instalando o CCNx
-  Na página do projeto [CCNx](www.ccnx.org), você encontrará todos os detalhes para a instalação em [https://www.ccnx.org/wiki/CCNx/InstallingCCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx) . Para utilizar a ferramenta **Mini-CCNx**, você não precisa criar o script de inicialização citado (init script). Atente para os pacotes que são pré-requisitos, como citados na página, pois eles são, de fato, necessários.
+### Installing CCNx
+
+In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx). To use **Mini-CCNx** you won't need to create the init script as outlined in the prior link. 
+Atente para os pacotes que são pré-requisitos, como citados na página, pois eles são, de fato, necessários.
 
 ### Obtendo e instalando o **Mini-CCNx**
   Para instalar nativamente o **Mini-CCNx** em sua máquina UBUNTU 12.04, você deve primeiro obter o código fonte da ferramenta.
@@ -20,5 +21,4 @@ Para instalar a **Mini-CCNx**, os passos abaixo devem ser seguidos.
   Em seguida, instale com:
 
 `mininet/util/install.sh -a`
-
 
