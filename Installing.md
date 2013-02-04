@@ -18,7 +18,7 @@ Now, to **Mini-CCNx** itself.
 
 ### Downloading and installing **Mini-CCNx**
 
- If you don't have it yet, you'll need to have _git_ installed first. In Ubuntu, that would be
+ If you don't have it yet, you'll need to have _git_ installed first. In Ubuntu, that would be:
 
 `sudo apt-get install git`
 
@@ -29,7 +29,8 @@ Go to your home directory and use the following command:
 
 As result, there will be a directory named _mn-ccnx_ in your home directory, containing all the source code.
 
+Still in your home directory, use the utility install script with the _-fnv_ options:
 
-  Em seguida, instale com:
+`sudo ./mn-ccnx/util/install.sh -fnv`
 
-`mininet/util/install.sh -a`
+Pre-requisite packages will be downloaded and installed during the process. 
