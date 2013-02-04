@@ -10,4 +10,4 @@ This really adds a realistic behavior to your tests.
 
 Each **Mini-CCNx** node (host or router) runs the official _**Project CCNx**_'s code (the daemon _ccnd_), so you'll be using the official CCN implementation.
 
-**Mini-CCNx** is a fork of the Mininet-HiFi [mininet.github.com/](mininet.github.com/) and extends it to bring it to the ICN world. **Mini-CCNx** has all the advantages of Mininet, such as Containter-Based Emulation, _cgroups_, and flexibility. 
+**Mini-CCNx** is a fork of [Mininet-HiFi](mininet.github.com/) and extends it to bring it to the ICN world. **Mini-CCNx** has all the advantages of Mininet, such as Containter-Based Emulation, _cgroups_, and flexibility. But it does much more: smooth integration with the official CCNx implementation using new node classes (_CCNHost_,_ CCNRouter_, CPULimitedCCNHost), FIB implementation, simple configuration with text files or GUI, FIB entries added automatically with configuration file, sample topologies and topology generators.
