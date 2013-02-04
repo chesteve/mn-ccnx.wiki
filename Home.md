@@ -1,5 +1,5 @@
 ***
-[**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | Installing | Example | Links/Related Projects
+[**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | Example | Links/Related Projects
 ***
 
 Welcome to the **Mini-CCNx** wiki!
