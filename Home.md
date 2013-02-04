@@ -8,7 +8,7 @@ With it, you'll be able to build several CCN topologies, each with hundreds of n
 And the best is: the code you run on **Mini-CCNx** is the same code that you'll use in a real network.
 This really adds a realistic behavior to your tests. 
 
-Each **Mini-CCNx** node (host or router) runs the official _**Project CCNx**_'s code (the daemon _ccnd_), so you'll be using the official CCN implementation.
+Each **Mini-CCNx** node (host or router) runs the official [_**Project CCNx**_](www.ccnx.org)'s code (the daemon _ccnd_), so you'll be using the official CCN implementation.
 
 **Mini-CCNx** is a fork of [Mininet-HiFi](mininet.github.com/) and extends it to bring it to the ICN world. **Mini-CCNx** has all the advantages of Mininet, such as Containter-Based Emulation, _cgroups_, and flexibility. But it does much more: 
 *  smooth integration with the official CCNx implementation using new node classes ( _CCNHost_, _CCNRouter_, _CPULimitedCCNHost_);
