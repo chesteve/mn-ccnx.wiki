@@ -1,7 +1,7 @@
 Welcome to the **Mini-CCNx** wiki!
 
 ***
-[**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) Installing Example
+[**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | Installing | Example | Links/Related Projects
 ***
 **Mini-CCNx** is a tool for agile prototyping of Information Centric Networks (ICN) based on the Content-Centric Network (CCN) model. 
 
