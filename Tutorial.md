@@ -48,3 +48,10 @@ Each line of this section specifies a router in the topology. The fields are the
 * _fib entries_: Same as in [hosts]
 
 So, the **s1** router in the example has no CPU limits and a FIB entry that points ccnx:/videos to the **h2** host.  
+
+#### The _[links]_ section
+
+This section describes the links between the previously created nodes (hosts or routers). 
+The syntax is:
+
+`node1:node2 [bw=<1-1000>] [loss=<0-100>] [delay=<1-1000>ms] `  
