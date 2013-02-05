@@ -9,5 +9,10 @@ The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx**
 Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. Below there's an example of a configuration file.
 
 `[hosts]`  
+`h1: app1 ccnx:/,s1`
+`h2: _   
 `[routers]`  
+`s1: ccnx:/videos,h2`  
 `[links]`  
+`h1:s1`  
+`h2:s1` 
