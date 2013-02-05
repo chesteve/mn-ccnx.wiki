@@ -47,4 +47,4 @@ Each line of this section specifies a router in the topology. The fields are the
 * _cpu_: Same as in [hosts]
 * _fib entries_: Same as in [hosts]
 
-So, the *s1* router in the example has no CPU limits and a FIB entry that points ccnx:/videos to the *h2* host.  
+So, the **s1** router in the example has no CPU limits and a FIB entry that points ccnx:/videos to the **h2** host.  
