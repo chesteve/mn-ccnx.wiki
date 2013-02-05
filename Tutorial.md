@@ -55,3 +55,5 @@ This section describes the links between the previously created nodes (hosts or 
 The syntax is:
 
 `node1:node2 [bw=<1-1000>] [loss=<0-100>] [delay=<1-1000>ms] `  
+
+* _node1:node2_: The name of the nodes in each end of the link. In the example, **h1** is linked to **s1**, that is linked to **h2**. The order doesn't matter, that is, _s1:h2_ will have the same effect as _h2:s1_.
