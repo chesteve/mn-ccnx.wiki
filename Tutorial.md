@@ -23,7 +23,7 @@ Let's check the details of each section.
 
 Each line in this section represents a host in your topology. Basically, a host is a CCN node that executes an specific application, acting like a client (issuing Interests to the network), a server (responding to Interest with ContentObjects) or both. The syntax of each line is:
 
-`_hostName_: (_appName_|_)`
+`hostName: (appName|_) [cpu=<0.00-1.00>] [ccn_uri1,next_host1] [ccn_uri2,next_host2]`
 
 Well, first of all, this section is delimited by the [hosts] expression.
 In each line, you'll specify a host name (h1 and h2 in the example), followed by the **:** . Each 
