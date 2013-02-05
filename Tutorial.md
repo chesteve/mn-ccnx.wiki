@@ -10,7 +10,7 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 
 `[hosts]`  
 `h1: app1 ccnx:/,s1`  
-`h2: _`     
+`h2: _ cpu=0.1`     
 `[routers]`    
 `s1: ccnx:/videos,h2`  
 `[links]`  
@@ -32,4 +32,8 @@ Each line in this section represents a host in your topology. Basically, a host 
 * _hostName_: any string representing the host name. We recommend using h1, h2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
 * _appName_: the name of the application that you want the host to automatically execute when **Mini-CCNx** begins. Please, note that you can start any other applications you want later. If you don't want any applications to be started at all, use the underscore mark. This field is mandatory.
 * _cpu_: this field is optional. If specified, the host will be limited to the percentage of cpu usage specified. If not specified, there will be no CPU limits for the host.
+* _fib entries_: the next entries will be tuples of ccn URIs and the next hop. These will be automatically inserted in the FIB of the host at its creation. They are optional, and you can add as many as you want.
+
+So, in the example the host **h1** will automatically execute app1, will have no CPU limit, and will have a FIB entry saying that the Interests matching the URI ccnx:/ will be forwarded to the node **s1**. 
+Host
  
