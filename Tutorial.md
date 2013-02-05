@@ -21,5 +21,9 @@ Let's check the details of each section.
 
 #### The _[hosts]_ section
 
+Each line in this section represents a host in your topology. Basically, a host is a CCN node that executes an specific application, acting like a client (issuing Interests to the network), a server (responding to Interest with ContentObjects) or both. The syntax of each line is:
+
+`_hostName_: (_appName_|_)`
+
 Well, first of all, this section is delimited by the [hosts] expression.
 In each line, you'll specify a host name (h1 and h2 in the example), followed by the **:** . Each 
