@@ -7,9 +7,9 @@ This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial ass
 The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx** configuration file. In this configuration file, you'll specify a lot of things, such as the hosts, routers, the links between them, the apps that will be executed on the hosts, FIB entries and CPU limit for each host/router. This configuration file is a simple text file, so it can be generated with your favorite editor or by your scripts.
 
 Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. 
-Let's suppose we want to build a topology with 2 hosts (**h1** and **h2**), and a central CCN router (**s1**) between them. That would be something like this:
+Let's suppose we want to build a topology with 2 hosts ( **h1** and **h2**), and a central CCN router ( **s1** ) between them. That would be something like this:
 
-**h1** ---------- **s1** ---------- **h2**
+h1 ---------- s1 ---------- h2
 
 
 Below there's an example of a configuration file representing a topology with 2 hosts, and a central CCN router between them.
