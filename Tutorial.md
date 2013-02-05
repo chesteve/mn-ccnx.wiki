@@ -8,6 +8,6 @@ The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx**
 
 Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. Below there's an example of a configuration file.
 
-`[hosts]`
-`[routers]`
-`[links]`
+`[hosts]`  
+`[routers]`  
+`[links]`  
