@@ -10,8 +10,8 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 
 `[hosts]`  
 `h1: app1 ccnx:/,s1`
-`h2: _   
-`[routers]`  
+`h2: _`     
+`[routers]`    
 `s1: ccnx:/videos,h2`  
 `[links]`  
 `h1:s1`  
