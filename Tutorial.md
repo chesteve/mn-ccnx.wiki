@@ -64,3 +64,7 @@ The syntax is:
 * _delay_: The delay, in ms, of the link.
 
 Therefore, the link **s1:h2** from the example has a bandwidth of 100 Mbps, with 1% packet loss and 10ms of delay.
+
+#### Back to our example
+
+Now that we have the configuration file, save it with the name **miniccnx.conf** .  This is a default name used by **miniccnx**. You can save the configuration file with the name that you want, as long as you pass its full path as the first argument to the **miniccnx** program.
