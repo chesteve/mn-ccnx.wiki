@@ -31,4 +31,5 @@ Each line in this section represents a host in your topology. Basically, a host 
 
 * _hostName_: any string representing the host name. We recommend using h1, h2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
 * _appName_: the name of the application that you want the host to automatically execute when **Mini-CCNx** begins. Please, note that you can start any other applications you want later. If you don't want any applications to be started at all, use the underscore mark. This field is mandatory.
-*_cpu_*:
+* _cpu_: this field is optional. If specified, the host will be limited to the percentage of cpu usage specified. If not specified, there will be no CPU limits for the host.
+ 
