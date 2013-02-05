@@ -16,3 +16,7 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 `[links]`  
 `h1:s1`  
 `h2:s1` 
+
+Let's check the details of each section.
+
+**** The [hosts] section
