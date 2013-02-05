@@ -12,7 +12,7 @@ Let's suppose we want to build a topology with 2 hosts ( **h1** and **h2**), and
 h1 ---------- s1 ---------- h2
 
 
-Below there's an example of a configuration file representing a topology with 2 hosts, and a central CCN router between them.
+Below there's an example of a **Mini-CCNx** configuration file that represents such topology, plus another extra configuration parameters. 
 
 `[hosts]`  
 `h1: app1 ccnx:/,s1`  
@@ -23,11 +23,7 @@ Below there's an example of a configuration file representing a topology with 2 
 `h1:s1 bw=100`  
 `h2:s1 bw=100 loss=1 delay=10ms` 
 
-This topology, for understanding purposes, is something like this:
-
-
-
-Let's check the details of each section.
+Let's check the details of each section and each possible parameter.
 
 #### The _[hosts]_ section
 
