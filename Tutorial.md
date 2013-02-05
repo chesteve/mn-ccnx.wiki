@@ -19,4 +19,4 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 
 Let's check the details of each section.
 
-**** The [hosts] section
+****The [hosts] section
