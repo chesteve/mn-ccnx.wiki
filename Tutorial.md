@@ -25,5 +25,4 @@ Each line in this section represents a host in your topology. Basically, a host 
 
 `hostName: (appName|_) [cpu=<0.00-1.00>] [ccn_uri1,next_host1] [ccn_uri2,next_host2]`
 
-Well, first of all, this section is delimited by the [hosts] expression.
-In each line, you'll specify a host name (h1 and h2 in the example), followed by the **:** . Each 
+* hostName: any string representing the host name. We recommend using h1, h2, ... such as in the example for maintaining the Mininet standard.
