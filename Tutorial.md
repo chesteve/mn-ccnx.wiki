@@ -6,7 +6,13 @@ This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial ass
 
 The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx** configuration file. In this configuration file, you'll specify a lot of things, such as the hosts, routers, the links between them, the apps that will be executed on the hosts, FIB entries and CPU limit for each host/router. This configuration file is a simple text file, so it can be generated with your favorite editor or by your scripts.
 
-Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. Below there's an example of a configuration file representing a topology with 2 hosts, and a central CCN router between them.
+Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. 
+Let's suppose we want to build a topology with 2 hosts (**h1** and **h2**), and a central CCN router (**s1**) between them. That would be something like this:
+
+**h1** ---------- **s1** ---------- **h2**
+
+
+Below there's an example of a configuration file representing a topology with 2 hosts, and a central CCN router between them.
 
 `[hosts]`  
 `h1: app1 ccnx:/,s1`  
@@ -14,12 +20,12 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 `[routers]`    
 `s1: ccnx:/videos,h2`  
 `[links]`  
-`h1:s1`  
-`h2:s1` 
+`h1:s1 bw=100`  
+`h2:s1 bw=100 loss=1 delay=10ms` 
 
 This topology, for understanding purposes, is something like this:
 
-h1 ---------- s1 ---------- h2
+
 
 Let's check the details of each section.
 
@@ -57,3 +63,8 @@ The syntax is:
 `node1:node2 [bw=<1-1000>] [loss=<0-100>] [delay=<1-1000>ms] `  
 
 * _node1:node2_: The name of the nodes in each end of the link. In the example, **h1** is linked to **s1**, that is linked to **h2**. The order doesn't matter, that is, _s1:h2_ will have the same effect as _h2:s1_.
+* _bw_: Bandwidth, in Mbps, ranging from 1 to 1000 Mbps
+* _loss_: The percentage of packet loss. Useful for emulating wireless links.
+* _delay_: The delay, in ms, of the link.
+
+Therefore, the link **s1:h2** from the example has a bandwidth of 100 Mbps, with 1% packet loss and 10ms of delay.
