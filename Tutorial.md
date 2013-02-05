@@ -35,5 +35,5 @@ Each line in this section represents a host in your topology. Basically, a host 
 * _fib entries_: the next entries will be tuples of ccn URIs and the next hop. These will be automatically inserted in the FIB of the host at its creation. They are optional, and you can add as many as you want.
 
 So, in the example the host **h1** will automatically execute app1, will have no CPU limit, and will have a FIB entry saying that the Interests matching the URI ccnx:/ will be forwarded to the node **s1**. 
-Host
+Host **h2** has no default app (see the underscore) and will have a CPU limit of 10%. Its FIB will be initially empty.
  
