@@ -20,3 +20,6 @@ Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _
 Let's check the details of each section.
 
 #### The _[hosts]_ section
+
+Well, first of all, this section is delimited by the [hosts] expression.
+In each line, you'll specify a host name (h1 and h2 in the example), followed by the **:** . Each 
