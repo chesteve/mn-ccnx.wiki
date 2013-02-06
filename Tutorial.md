@@ -88,4 +88,16 @@ You'll now have a complete CCNx environment running. Like in Mininet, in the pro
 
 will open 2 xterms, one for each host.
 
+#### CCN enters
+
+Now, use the new **ccndump** in the prompt.
+
+`miniccnx> ccndump`
+
+This will list, for each node, the FIB entries. You will get something like this:
+
+`h1: ('ccnx:/', 's1')` 
+`h2:` 
+`s1: ('ccnx:/videos', 'h2')`
+
  
