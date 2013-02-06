@@ -73,4 +73,8 @@ To run **Mini-CCNx**, do
 
 `sudo miniccnx`
 
-Again, note that you'll need administrative privileges to run it.
+in the same directory that you have your **miniccnx.conf** file. Alternatively,  execute it with
+
+`sudo miniccnx /full/path/to/conf_file`
+
+Again, note that you'll need administrative privileges to run it. The **miniccnx** binary will parse all the hosts, routers and links 
