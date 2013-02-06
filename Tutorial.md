@@ -82,4 +82,10 @@ Again, note that you'll need administrative privileges to run it.
 
 The **miniccnx** binary will parse all the hosts, routers and links in the configuration file and will instantiate each of them, according to the desired configurations.
 
-You'll now have a complete CCNx environment running. Like in Mininet, in the prompt, you can use the commands **net**, **dump** and others to check the connectivity of the running topology. 
+You'll now have a complete CCNx environment running. Like in Mininet, in the prompt, you can use the commands _net_, _dump_ and others to check the connectivity of the running topology. You can run specific xterms to each of the nodes. That is, using
+
+`xterm h1 h2`
+
+will open 2 xterms, one for each host.
+
+ 
