@@ -4,6 +4,8 @@
 
 This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial assumes you already have **Mini-CCNx** installed. If that's not the case, please see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing).
 
+### **Mini-CCNx** Configuration File
+
 The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx** configuration file. In this configuration file, you'll specify a lot of things, such as the hosts, routers, the links between them, the apps that will be executed on the hosts, FIB entries and CPU limit for each host/router. This configuration file is a simple text file, so it can be generated with your favorite editor or by your scripts.
 
 Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. 
@@ -25,7 +27,7 @@ Below there's an example of a **Mini-CCNx** configuration file that represents s
 
 Let's check the details of each section and each possible parameter.
 
-#### The _[hosts]_ section
+##### The _[hosts]_ section
 
 Each line in this section represents a host in your topology. Basically, a host is a CCN node that executes an specific application, acting like a client (issuing Interests to the network), a server (responding to Interest with ContentObjects) or both. The syntax of each line is:
 
@@ -39,7 +41,7 @@ Each line in this section represents a host in your topology. Basically, a host 
 So, in the example the host **h1** will automatically execute app1, will have no CPU limit, and will have a FIB entry saying that the Interests matching the URI ccnx:/ will be forwarded to the node **s1**. 
 Host **h2** has no default app (see the underscore) and will have a CPU limit of 10%. Its FIB will be initially empty.
 
-#### The _[routers]_ section
+##### The _[routers]_ section
 
 Each line of this section specifies a router in the topology. The fields are the same as the ones from the [hosts] section, with the exception that routers don't have applications.
 
@@ -51,7 +53,7 @@ Each line of this section specifies a router in the topology. The fields are the
 
 So, the **s1** router in the example has no CPU limits and a FIB entry that points ccnx:/videos to the **h2** host.  
 
-#### The _[links]_ section
+##### The _[links]_ section
 
 This section describes the links between the previously created nodes (hosts or routers). 
 The syntax is:
