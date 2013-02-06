@@ -108,6 +108,6 @@ If you want a more detailed output, such as the one given by **ccndstatus** (bui
 
 `miniccnx> h1 ccndstatus`
 
-This will give detailed information about faces, faces status and the FIB of node *h1*.
+This will give detailed information about faces, faces status and the FIB entries as seen by _ccnd_ of node **h1**.
 
  
