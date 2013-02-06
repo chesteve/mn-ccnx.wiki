@@ -98,8 +98,8 @@ Now, use the new **ccndump** in the prompt.
 
 This will list, for each node, the FIB entries. You will get something like this:
 
-`h1: ('ccnx:/', 's1')` 
-`h2:` 
-`s1: ('ccnx:/videos', 'h2')`
+`h1: ('ccnx:/', 's1')`  
+`h2:`   
+`s1: ('ccnx:/videos', 'h2')`  
 
  
