@@ -102,4 +102,12 @@ This will list, for each node, the FIB entries. You will get something like this
 `h2:`   
 `s1: ('ccnx:/videos', 'h2')`  
 
+This is exactly what we've specified in the configuration file. 
+
+If you want a more detailed output, such as the one given by **ccndstatus** (built-in from CCNx), do:
+
+`miniccnx> h1 ccndstatus`
+
+This will give detailed information about faces, faces status and the FIB of node *h1*.
+
  
