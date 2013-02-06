@@ -68,3 +68,9 @@ Therefore, the link **s1:h2** from the example has a bandwidth of 100 Mbps, with
 #### Back to our example
 
 Now that we have the configuration file, save it with the name **miniccnx.conf** .  This is a default name used by **miniccnx**. You can save the configuration file with the name that you want, as long as you pass its full path as the first argument to the **miniccnx** program.
+
+To run **Mini-CCNx**, do
+
+`sudo miniccnx`
+
+Again, note that you'll need administrative privileges to run it.
