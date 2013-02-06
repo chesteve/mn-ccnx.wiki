@@ -77,4 +77,9 @@ in the same directory that you have your **miniccnx.conf** file. Alternatively, 
 
 `sudo miniccnx /full/path/to/conf_file`
 
-Again, note that you'll need administrative privileges to run it. The **miniccnx** binary will parse all the hosts, routers and links 
+if you have the configuration file with another name or in a different directory.
+Again, note that you'll need administrative privileges to run it.
+
+The **miniccnx** binary will parse all the hosts, routers and links in the configuration file and will instantiate each of them, according to the desired configurations.
+
+You'll now have a complete CCNx environment running. Like in Mininet, in the prompt, you can use the commands **net**, **dump** and others to check the connectivity of the running topology. 
