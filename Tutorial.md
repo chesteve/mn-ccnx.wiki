@@ -163,7 +163,7 @@ This will make a template like this:
 `h1:`  
 `h2:`  
 `h3:`  
-`[routers]` 
+`[routers]`  
 `s4:`  
 `s5:`  
 `[links]`  
@@ -173,3 +173,6 @@ This will make a template like this:
 `h1:s4`  
 `s4:h2`  
 
+Now, you can manually insert FIB entries, CPU limits and link configurations, or use scripts, as you wish. 
+
+Using **miniccnxedit** is useful when you need a graphical view of you scenario.
