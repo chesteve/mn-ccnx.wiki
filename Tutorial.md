@@ -2,7 +2,7 @@
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | [**Tutorial**](https://github.com/carlosmscabral/mn-ccnx/wiki/Tutorial) | Links/Related Projects
 ***
 
-This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial assumes you already have **Mini-CCNx** installed. If that's not the case, please see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing).
+This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial assumes you already have **Mini-CCNx** installed. If that's not the case, please see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing). **Mini-CCNx** is a fork of _Mininet_. It would be nice to get familiar with it first. See the [Mininet Walkthrough](http://mininet.github.com/walkthrough/).
 
 ### **Mini-CCNx** Configuration File
 
@@ -20,7 +20,7 @@ Below there's an example of a **Mini-CCNx** configuration file that represents s
 `h1: app1 ccnx:/,s1`  
 `h2: _ cpu=0.1`     
 `[routers]`    
-`s1: ccnx:/videos,h2`  
+`s1: ccnx:/test,h2`  
 `[links]`  
 `h1:s1 bw=100`  
 `h2:s1 bw=100 loss=1 delay=10ms` 
@@ -112,4 +112,20 @@ This will give detailed information about faces, faces status and the FIB entrie
 
  #### Running a simple CCN application
 
-As an example, we'll use the [ccnping](https://github.com/NDN-Routing/ccnping) application. We'll run a _ccnpingserver_ in host **h2** that will respond to **h1**'s _ccnping_s.
+As an example, we'll use the [ccnping](https://github.com/NDN-Routing/ccnping) application. We'll run a _ccnpingserver_ in host **h2** that will respond to **h1**'s _ccnpings_ . Be sure to have the _ccnping_ application installed (in the VM, it's already available!).
+
+Open an xterm for **h2** and another for **h1**.
+
+`miniccnx> xterm h1 h2`
+
+Now, in **h2**'s terminal execute
+
+`ccnpingserver ccnx:/test`
+
+This will make **h2** to respond to any _ccnpings_ with the prefix _ccnx:/test/ping_.
+
+Now, let's use **h1** to ping **h2**. In **h1**'s terminal, execute
+
+`ccnping ccnx:/test`
+
+Now you can see 
