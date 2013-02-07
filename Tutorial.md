@@ -133,3 +133,5 @@ Now you can see the _ccnpings_ flowing and the RTT values.
 ![ccnping](http://i1295.photobucket.com/albums/b623/carlosmscabral/ccnping_zps1d633361.png)
 
 ### Details
+
+What happened here? Well, the _ccnping_ on **h1** generated Interests for the content names ccnx:/test/ping/<random-number>. The local _ccnd_ on **h1** received such Interests and forwarded them to **s1**, because in the configuration file we'be added an entry that said: "forward to **s1** all Interests with a prefix that matches _ccnx:/_ .
