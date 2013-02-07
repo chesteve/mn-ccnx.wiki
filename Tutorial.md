@@ -142,3 +142,34 @@ Well, the _ccnping_ on **h1** generated Interests for the content names ccnx:/te
 To close **Mini-CCNx** simply type in the command line
 
 `miniccnx> quit`
+
+
+### Using miniccnxedit
+
+To generate templates for the configuration file, one can easily use the provided **miniccnxedit** application.
+
+Execute it in a shell.
+
+`miniccnxedit`
+
+A GUI will open. You can then drag-and-drop routers and hosts to the canvas and draw the links between them. For instance:
+
+![miniccnxedit](http://i1295.photobucket.com/albums/b623/carlosmscabral/miniccnxedit_zps39a51b5a.png)
+
+This will make a template like this:
+
+
+`[hosts]`  
+`h1:`  
+`h2:`  
+`h3:`  
+`[routers]` 
+`s4:`  
+`s5:`  
+`[links]`  
+`s4:s5`  
+`h3:s5`  
+`h3:s4`  
+`h1:s4`  
+`s4:h2`  
+
