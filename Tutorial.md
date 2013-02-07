@@ -137,3 +137,8 @@ Now you can see the _ccnpings_ flowing and the RTT values.
 What happened here?  
 Well, the _ccnping_ on **h1** generated Interests for the content names ccnx:/test/ping/<< random-number >>. The local _ccnd_ on **h1** received such Interests and forwarded them to **s1**, because in the configuration file we'be added an entry that said: "forward to **s1** all Interests with a prefix that matches _ccnx:/_ ". Well, when the Interest arrived in **s1** it was forwarded to **h2**, because of the rule with inserted with the prefix _ccnx:/test_ . Finally, our Interest arrived on **h2**, was forwarded to the _ccnpingserver_ application that built, in response to this Interest, a ContentObject. This ContentObject then goes all the way back to **h1**, and them the RTT is calculated, as shown above. 
 
+### Exiting
+
+To close **Mini-CCNx** simply type in the command line
+
+`miniccnx> quit`
