@@ -110,7 +110,7 @@ If you want a more detailed output, such as the one given by **ccndstatus** (bui
 
 This will give detailed information about faces, faces status and the FIB entries as seen by _ccnd_ of node **h1**.
 
- #### Running a simple CCN application
+#### Running a simple CCN application
 
 As an example, we'll use the [ccnping](https://github.com/NDN-Routing/ccnping) application. We'll run a _ccnpingserver_ in host **h2** that will respond to **h1**'s _ccnpings_ . Be sure to have the _ccnping_ application installed (in the VM, it's already available!).
 
