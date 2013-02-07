@@ -2,7 +2,7 @@
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | [**Tutorial**](https://github.com/carlosmscabral/mn-ccnx/wiki/Tutorial) | Links/Related Projects
 ***
 
-This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial assumes you already have **Mini-CCNx** installed. If that's not the case, please see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing). **Mini-CCNx** is a fork of _Mininet_. It would be nice to get familiar with it first. See the [Mininet Walkthrough](http://mininet.github.com/walkthrough/).
+This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial assumes you already have **Mini-CCNx** installed. If that's not the case, please see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing). **Mini-CCNx** is a fork of _Mininet_. It would be nice to get familiar with it first. See the [Mininet Walkthrough](http://mininet.github.com/walkthrough/) for more information on _Mininet_. 
 
 ### **Mini-CCNx** Configuration File
 
