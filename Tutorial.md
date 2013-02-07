@@ -131,3 +131,5 @@ Now, let's use **h1** to ping **h2**. In **h1**'s terminal, execute
 Now you can see the _ccnpings_ flowing and the RTT values.
 
 ![ccnping](http://i1295.photobucket.com/albums/b623/carlosmscabral/ccnping_zps1d633361.png)
+
+#### Details
