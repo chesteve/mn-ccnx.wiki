@@ -175,4 +175,4 @@ This will make a template like this:
 
 Now, you can manually insert FIB entries, CPU limits and link configurations, or use scripts, as you wish. 
 
-Using **miniccnxedit** is useful when you need a graphical view of you scenario.
+Using **miniccnxedit** is useful when you need a graphical view of your scenario.
