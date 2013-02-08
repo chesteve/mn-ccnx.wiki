@@ -31,7 +31,7 @@ Let's check the details of each section and each possible parameter.
 
 Each line in this section represents a host in your topology. Basically, a host is a CCN node that executes an specific application, acting like a client (issuing Interests to the network), a server (responding to Interest with ContentObjects) or both. The syntax of each line is:
 
-`hostName: (appName|_) [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2]`
+`hostName: (appName|_) [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2] ...`
 
 * _hostName_: any string representing the host name. We recommend using h1, h2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
 * _appName_: the name of the application that you want the host to automatically execute when **Mini-CCNx** begins. Please, note that you can start any other applications you want later. If you don't want any applications to be started at all, use the underscore mark. This field is mandatory.
@@ -45,7 +45,7 @@ Host **h2** has no default app (see the underscore) and will have a CPU limit of
 
 Each line of this section specifies a router in the topology. The fields are the same as the ones from the [hosts] section, with the exception that routers don't have applications.
 
-`routerName: [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2]`
+`routerName: [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2] ...`
 
 * _routerName_: Same as in [hosts]. We recommend using s1, s2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
 * _cpu_: Same as in [hosts]
