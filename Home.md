@@ -1,7 +1,8 @@
-![logo](http://i1295.photobucket.com/albums/b623/carlosmscabral/4acbd513-2b79-4ccc-b351-a366e9336011_zps805285d5.jpg)
+
 ***
 [**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | [**Tutorial**](https://github.com/carlosmscabral/mn-ccnx/wiki/Tutorial) | Links/Related Projects
 ***
+![logo](http://i1295.photobucket.com/albums/b623/carlosmscabral/miniccnx_zpsda0d3a0a.jpg)
 
 Welcome to the **Mini-CCNx** wiki!
 
