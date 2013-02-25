@@ -33,3 +33,22 @@ In the left menu, we have, in order:
 * **router**: represents a CCN router.
 * **link**: blue lines that represents the links between CCN nodes.
 * **generate button**: when you are done building your topology, click in "Generate". If no specific template file name was given, this will generate a file, in the current directory, with the name **miniccnx.conf**. 
+
+For the example in the picture above, the generated template will be:
+
+
+`[hosts]`  
+`h1:`  
+`h2:`  
+`h3:`  
+`[routers]`  
+`s4:`  
+`s5:`  
+`[links]`  
+`s4:s5`  
+`h3:s5`  
+`h3:s4`  
+`h1:s4`  
+`s4:h2`  
+
+Now, if desired, you can add FIB entries, apps, CPU limitation, link parameters, etc.
