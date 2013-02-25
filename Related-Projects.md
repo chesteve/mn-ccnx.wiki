@@ -11,3 +11,7 @@
 [Mininet](http://mininet.github.com/) - The project **Mini-CCNx** was forked from. Focused in fast prototyping of OpenFlow-based networks.
 
 [Python](http://www.python.org/) - Mininet and **Mini-CCNx** are written mostly in Python. If you want to extend **Mini-CCNx** and don't know Python yet, [here](http://docs.python.org/2.7/) is the right place to start.
+
+[CCN Ping](https://github.com/NDN-Routing/ccnping) - Useful for testing connectivity and for delay measures.
+
+[CCN Traffic](http://wiki.arl.wustl.edu/onl/index.php/CCNx:_traffic_generation) - Tools for traffic generation, using the _ccndelphi_ and **_ccntraffic_** applications.
