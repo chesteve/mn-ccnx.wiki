@@ -9,7 +9,7 @@
 
 [Project CCNx](https://www.ccnx.org/) - The NDN Project official implementation. **Mini-CCNx** uses it.
 
-[Mininet](http://mininet.github.com/) - The project **Mini-CCNx** was forked from. Focused in fast prototyping of OpenFlow-based networks.
+[Mininet](http://mininet.github.com/) - The project **Mini-CCNx** was forked from. Focused on fast prototyping of OpenFlow-based networks.
 
 [Python](http://www.python.org/) - Mininet and **Mini-CCNx** are written mostly in Python. If you want to extend **Mini-CCNx** and don't know Python yet, [here](http://docs.python.org/2.7/) is the right place to start.
 
