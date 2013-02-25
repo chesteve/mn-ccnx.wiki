@@ -10,4 +10,8 @@ After properly installing **Mini-CCNx** (see [Installing](https://github.com/car
 
 `miniccnxedit`
 
-Please note you don't need to be root to generate the template.
+Please note you don't need to be root to generate the template. A window like the one below will open.
+
+![miniccnxedit](http://i1295.photobucket.com/albums/b623/carlosmscabral/miniccnxedit_zps39a51b5a.png)
+
+In the left menu, we have a 
