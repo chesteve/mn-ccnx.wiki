@@ -1,4 +1,4 @@
-Based on miniedit.py, by Bob Lantz, *miniccnxedit* is a GUI used to visually generate **Mini-CCNx** template files.
+Based on miniedit.py, by Bob Lantz, **_miniccnxedit_** is a GUI used to visually generate **Mini-CCNx** template files.
 
 ### What is it?
 
@@ -6,4 +6,8 @@ Written in Python, **miniccxedit** uses the [TkInter framework](http://wiki.pyth
 
 ### How to use it
 
-After properly installing **Mini-CCNx** (see [Installing]()).
+After properly installing **Mini-CCNx** (see [Installing](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing)), simply invoke it with
+
+`miniccnxedit`
+
+Please note you don't need to be root to generate the template.
