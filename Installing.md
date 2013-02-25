@@ -3,7 +3,7 @@
 ***
 
 
-To install the **Mini-CCNx**, follow the steps below. All of them are required!
+In order to install **Mini-CCNx**, follow the steps below. All of them are required!
 
 ### What equipment will I need ? 
  
