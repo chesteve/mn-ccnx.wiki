@@ -12,13 +12,14 @@ After properly installing **Mini-CCNx** (see [Installing](https://github.com/car
 
 More details:
 
-Usage: miniccnx [template_file]
-    If no template_file is given, will try to load template 
-    from file miniccnx.conf in the current directory.
+`Usage: miniccnx [template_file]`  
+    `If no template_file is given, will try to load template`   
+    `from file miniccnx.conf in the current directory.`  
     
 
-Options:
-  -h, --help  show this help message and exit
+`Options:`  
+  `-h, --help  show this help message and exit`  
+
 
 
 Please note you don't need to be root to generate the template. A window like the one below will open.
