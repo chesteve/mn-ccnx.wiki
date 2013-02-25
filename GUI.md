@@ -32,4 +32,4 @@ In the left menu, we have, in order:
 * **host**: represents a CCN host that will run a CCN app.
 * **router**: represents a CCN router.
 * **link**: blue lines that represents the links between CCN nodes.
-* **generate button**: when you are done building your topology, click in "Generate". 
+* **generate button**: when you are done building your topology, click in "Generate". If no specific template file name was given, this will generate a file, in the current directory, with the name **miniccnx.conf**. 
