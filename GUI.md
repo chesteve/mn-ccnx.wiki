@@ -52,3 +52,8 @@ For the example in the picture above, the generated template will be:
 `s4:h2`  
 
 Now, if desired, you can add FIB entries, apps, CPU limitation, link parameters, etc.
+
+
+### When not to use it
+
+It's not recommended to use **miniccnxedit** if you have a huge scenario, like one with 100 nodes, for example. In this case, it will be faster to use scripting for generating the template file (remember, it's a simple text file), like BASH ou Python.
