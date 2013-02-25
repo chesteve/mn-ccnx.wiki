@@ -10,6 +10,17 @@ After properly installing **Mini-CCNx** (see [Installing](https://github.com/car
 
 `miniccnxedit`
 
+More details:
+
+Usage: miniccnx [template_file]
+    If no template_file is given, will try to load template 
+    from file miniccnx.conf in the current directory.
+    
+
+Options:
+  -h, --help  show this help message and exit
+
+
 Please note you don't need to be root to generate the template. A window like the one below will open.
 
 ![miniccnxedit](http://i1295.photobucket.com/albums/b623/carlosmscabral/miniccnxedit_zps39a51b5a.png)
@@ -17,4 +28,7 @@ Please note you don't need to be root to generate the template. A window like th
 In the left menu, we have, in order:
 
 * **arrow**: use it to move nodes around. Doesn't affect the generated template file.
-* **
+* **host**: represents a CCN host that will run a CCN app.
+* **router**: represents a CCN router.
+* **link**: blue lines that represents the links between CCN nodes.
+* **generate button**: when you are done building your topology, click in "Generate". 
