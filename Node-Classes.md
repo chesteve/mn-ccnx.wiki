@@ -7,3 +7,5 @@ Below we show a simple class diagram with the node classes implemented by **Mini
 ![class](http://i1295.photobucket.com/albums/b623/carlosmscabral/class_diagram_zps5edb0d40.png)
 
 **Mini-CCNx** brings three new nodes to Mininet: _CCNHost_, _CPULimitedCCNHost_ and _CCNRouter_ (the blue ones in the figure).
+
+#### CCNHost
