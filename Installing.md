@@ -35,3 +35,15 @@ Still in your home directory, use the utility install script with the _-fnv_ opt
 `sudo ./mn-ccnx/util/install.sh -fnv`
 
 Pre-requisite packages will be downloaded and installed during the process. 
+
+### Using the pre-configured VM
+
+You can download a pre-configured VM, with ccnx-0.7.0 and **Mini-CCNx** already installed [here](https://www.dropbox.com/s/5t0xtqp0jrit6jx/Ubuntu_Mini-CCNx.ova).
+
+It in the **ova** format, and you can try it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
+
+The username and password are:
+* **username =** user
+* **password =** user
+
+_user_ is in the sudoers list, so you can run **Mini-CCNx** with sudo.
