@@ -46,4 +46,4 @@ The username and password are:
 * **username =** user
 * **password =** user
 
-_user_ is in the sudoers list, so you can run **Mini-CCNx** with sudo.
+_user_ is in the sudoers list, so you can run **Mini-CCNx** with sudo and _user_.
