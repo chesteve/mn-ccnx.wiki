@@ -10,4 +10,8 @@ Below we show a simple class diagram with the node classes implemented by **Mini
 
 #### CCNHost
 
-Extends the basic _Host_ class. Configures the _ccnd_ socket, log file, port and starts the _ccnd_ daemon. 
+Extends the basic _Host_ class. 
+
+* Configures the _ccnd_ socket, log file, port and starts the _ccnd_ daemon. 
+* From the parser, configures two news parameters for the host: 
+* * FIB:
