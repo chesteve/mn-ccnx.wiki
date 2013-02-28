@@ -9,3 +9,5 @@ Below we show a simple class diagram with the node classes implemented by **Mini
 **Mini-CCNx** brings three new nodes to Mininet: _CCNHost_, _CPULimitedCCNHost_ and _CCNRouter_ (the blue ones in the figure).
 
 #### CCNHost
+
+Extends the basic _Host_ class. Configures the _ccnd_ socket, log file, port and starts the _ccnd_ daemon. 
