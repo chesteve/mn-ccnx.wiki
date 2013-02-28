@@ -33,8 +33,15 @@ Run
 
 and you'll have:
 
-`Usage: generate_linear num_nodes [template_file] [delay]`  
+`Usage: generate_linear.py num_nodes [template_file] [delay]`  
     `Generates template_file with a linear topology with num_nodes and`     
     `delay in the links (10ms, 100ms, etc).If no template_file is given,`  
     `will write to default file miniccnx.conf in the current directory.`   
 
+This script will create *num_nodes* nodes in a linear fashion, like this:
+
+![linear](http://i1295.photobucket.com/albums/b623/carlosmscabral/Linear_zps5901f6cf.png)
+
+This script automatically adds FIB entries with every prefix pointing to the next node in the sequence.
+
+Also, note that you can optionally insert delay values to the links of this topology.
