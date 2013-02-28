@@ -1,0 +1,7 @@
+***
+[**Home**](https://github.com/carlosmscabral/mn-ccnx/wiki/Home) | [**Installing**](https://github.com/carlosmscabral/mn-ccnx/wiki/Installing) | [**Tutorial**](https://github.com/carlosmscabral/mn-ccnx/wiki/Tutorial) | [**GUI**](https://github.com/carlosmscabral/mn-ccnx/wiki/GUI) | [**Tech Reports**](https://github.com/carlosmscabral/mn-ccnx/wiki/Tech-Reports) | [**Related Projects**](https://github.com/carlosmscabral/mn-ccnx/wiki/Related-Projects)
+***
+
+Below we show a simple class diagram with the node classes implemented by Mini-CCNx:
+
+![class](http://i1295.photobucket.com/albums/b623/carlosmscabral/class_diagram_zps5edb0d40.png)
