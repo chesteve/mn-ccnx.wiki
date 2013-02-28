@@ -34,4 +34,18 @@ Extends the _CPULimitedHost_ class.
 * Builds IP connectivity to other CCNHosts;
 * Implements methods for manually inserting and removing FIB entries;
 * When terminated, is responsible for shutting down the _ccnd_ daemon and cleaning up. 
-* Responsible for holding the _Core_ and _CPU_ parameters. Basically, each CPULimitedHost will be mapped into a **cgroup**.
+* Responsible for holding the _core_ and _CPU_ parameters. Basically, each CPULimitedHost will be mapped into a **cgroup** with limited CPU and with permission to run in the specified core.
+
+
+### Limiting CPU usage
+
+Using **cgroups**, you can emulate the limitation of resources to each node (that in the end will be a group of processes). This brings isolation to **Mini-CCNx**, providing high-fidelity behavior (as introduced by Mininet).
+
+The CPU parameter is a given percentage. It will be multiplied by the number of cores in you machine. For example, if you have a 4-core machine, you have a total computing power of 400%. If you specify, in the **Mini-CCNx** configuration file, a percentage of CPU like
+
+...
+`[routers]`  
+`s1: cpu=0.1`  
+...
+
+**s1** will have a total 0.1 x 4 = 40% of the total CPU power of the machine, that is 400%.
