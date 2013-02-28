@@ -8,11 +8,11 @@ Inside the *ccn_utils* directory, **Mini-CCNx** provides 2 automatic topology ge
 
 Run
 
-`generate_mesh.py -h`  
+`./generate_mesh.py -h`  
 
 and you'll have:
 
-`Usage: generate_mesh num_nodes [template_file]`  
+`Usage: generate_mesh.py num_nodes [template_file]`  
     `Generates template_file with a full mesh topology with num_nodes`  
     `If no template_file is given, will write to default`  
     `file miniccnx.conf in the current directory.`  
@@ -24,3 +24,17 @@ The **generate_mesh.py** script will create a default **Mini-CCNx** configuratio
 That is, each node has connections to all the other nodes in the topology. 
 
 This script does not include any FIB entries or link configurations.
+
+### generate_linear.py
+
+Run
+
+`./generate_linear.py -h`  
+
+and you'll have:
+
+`Usage: generate_linear num_nodes [template_file] [delay]`
+    `Generates template_file with a linear topology with num_nodes and`   
+    `delay in the links (10ms, 100ms, etc).If no template_file is given,`  
+    `will write to default file miniccnx.conf in the current directory.`   
+
