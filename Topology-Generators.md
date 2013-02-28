@@ -6,7 +6,7 @@ Inside the *ccn_utils* directory, **Mini-CCNx** provides 2 automatic topology ge
 
 ### generate_mesh.py
 
-Execute 
+Run
 
 `generate_mesh.py -h`  
 
