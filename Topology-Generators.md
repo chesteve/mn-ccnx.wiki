@@ -16,3 +16,11 @@ and you'll have:
     `Generates template_file with a full mesh topology with num_nodes`  
     `If no template_file is given, will write to default`  
     `file miniccnx.conf in the current directory.`  
+
+The **generate_mesh.py** script will create a default **Mini-CCNx** configuration file with *num_nodes* totally connected. For example, 6 nodes in a mesh connection is something like this:
+
+![mesh](http://i1295.photobucket.com/albums/b623/carlosmscabral/NetworkDiagram1_zps31aacc10.png)
+
+That is, each node has connections to all the other nodes in the topology. 
+
+This script does not include any FIB entries or link configurations.
