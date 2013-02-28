@@ -33,8 +33,8 @@ Run
 
 and you'll have:
 
-`Usage: generate_linear num_nodes [template_file] [delay]`
-    `Generates template_file with a linear topology with num_nodes and`   
+`Usage: generate_linear num_nodes [template_file] [delay]`  
+    `Generates template_file with a linear topology with num_nodes and`     
     `delay in the links (10ms, 100ms, etc).If no template_file is given,`  
     `will write to default file miniccnx.conf in the current directory.`   
 
