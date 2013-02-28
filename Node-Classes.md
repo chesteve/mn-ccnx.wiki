@@ -12,6 +12,8 @@ Below we show a simple class diagram with the node classes implemented by **Mini
 
 Extends the basic _Host_ class. 
 
-* Configures the _ccnd_ socket, log file, port and starts the _ccnd_ daemon. 
-* From the parser, configures two news parameters for the host: 
-* * FIB:
+* Configures the _ccnd_ socket, log file, port and starts the _ccnd_ daemon;
+* From the parser, configures two news parameters for the host: FIB (Forwarding Information Base) and APP (application that will run on this node);
+* Builds IP connectivity to other CCNHosts;
+* Implements methods for manually inserting and removing FIB entries;
+* When terminated, responsible for terminating the _ccnd_ daemon and cleaning up. 
