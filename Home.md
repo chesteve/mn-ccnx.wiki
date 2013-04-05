@@ -29,3 +29,6 @@ We really believe **Mini-CCNx** will be able to drive new possibilities in CCNx 
 * _caching_: because of the same reasons outlined above, it should be easy to check the behavior of dynamic caching strategies in different scenarios and topologies;
 * _apps_: how does my content-oriented application work in a wireless link? This will be easy to answer using **Mini-CCNx**'s link editor, inserting losses on the desired links.
 
+## Contacts
+
+We intend to create a discussion list soon. For now, please contact me via cabral@dca.fee.unicamp.br in case you have any doubts!
