@@ -28,3 +28,5 @@ We really believe **Mini-CCNx** will be able to drive new possibilities in CCNx 
 * _routing_: with **Mini-CCNx**, it's very easy (and fast!) to build new topologies or even add dynamic link changes (links up/down). Therefore, this will be useful for those testing new routing strategies for CCN;
 * _caching_: because of the same reasons outlined above, it should be easy to check the behavior of dynamic caching strategies in different scenarios and topologies;
 * _apps_: how does my content-oriented application work in a wireless link? This will be easy to answer using **Mini-CCNx**'s link editor, inserting losses on the desired links.
+
+*** Contacts ***
