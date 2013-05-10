@@ -4,7 +4,9 @@
 
 **Publications**
 
-[Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães.    Mini-CCNx: prototipagem rápida para Redes Orientadas a Conteúdo baseadas em CCN. In Salão de Ferramentas - XXXI Simpósio Brasileiro de Redes de Computadores - SBRC'2013, Brasilia, Brazil, May 2013](https://www.dropbox.com/s/2ch0i17jjrb7wge/miniccnx_sbrc2013-final.pdf). - [Presentation](http://www.slideshare.net/carlosmscabral/sbrc2013)
+* [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães.    Mini-CCNx: prototipagem rápida para Redes Orientadas a Conteúdo baseadas em CCN. In Salão de Ferramentas - XXXI Simpósio Brasileiro de Redes de Computadores - SBRC'2013, Brasilia, Brazil, May 2013](https://www.dropbox.com/s/2ch0i17jjrb7wge/miniccnx_sbrc2013-final.pdf).  
+
+[Presentation](http://www.slideshare.net/carlosmscabral/sbrc2013)
 
 **Tech Reports**
 
