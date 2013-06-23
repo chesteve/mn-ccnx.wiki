@@ -10,9 +10,9 @@
 
 **Publications**
 
-1.  [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães.  Mini-CCNx: Fast Prototyping for Named Data Networking. In SIGCOMM 2013 - ICN'13 Workshop - Hong Kong, August 2013](https://www.dropbox.com/s/5xy2aigvisaio65/icnp0027-cabral.pdf)
+1.  [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães.  Mini-CCNx: Fast Prototyping for Named Data Networking. In ACM SIGCOMM 2013 - ICN'13 Workshop - Hong Kong, August 2013](https://www.dropbox.com/s/5xy2aigvisaio65/icnp0027-cabral.pdf)
 
-2. [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães. Reproducing Real NDN Experiments using Mini-CCNx. In SIGCOMM 2013 - ICN'13 Workshop - Hong Kong, August 2013](https://www.dropbox.com/s/nec62km0j17f3ta/icnd0019-cabral.pdf)
+2. [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães. Reproducing Real NDN Experiments using Mini-CCNx. In ACM SIGCOMM 2013 - ICN'13 Workshop - Hong Kong, August 2013](https://www.dropbox.com/s/nec62km0j17f3ta/icnd0019-cabral.pdf)
 
 3.  [Carlos Cabral, Christian Esteve Rothenberg, Mauricio Magalhães.    Mini-CCNx: prototipagem rápida para Redes Orientadas a Conteúdo baseadas em CCN. In Salão de Ferramentas - XXXI Simpósio Brasileiro de Redes de Computadores - SBRC'2013, Brasilia, Brazil, May 2013](https://www.dropbox.com/s/2ch0i17jjrb7wge/miniccnx_sbrc2013-final.pdf). Presentation can be found [here](http://www.slideshare.net/carlosmscabral/sbrc2013).
 
