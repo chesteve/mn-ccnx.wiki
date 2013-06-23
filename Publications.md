@@ -4,9 +4,9 @@
 
 **Tech Reports**
 
-* [TR01](https://www.dropbox.com/s/6ph0neazhktgunq/icn13-mn-ccnx.pdf) - Mini-CCNx's main Tech Report. Mar/2013.
+* [TR001](https://www.dropbox.com/s/6ph0neazhktgunq/icn13-mn-ccnx.pdf) - Mini-CCNx's main Tech Report. Mar/2013.
 
-* [Feb/2013](https://www.dropbox.com/s/zeyk0q25jotn512/miniccnx.pdf) - In portuguese, [SBC](http://www.sbc.org.br/) format.
+* [TR002](https://www.dropbox.com/s/zeyk0q25jotn512/miniccnx.pdf) - In portuguese, [SBC](http://www.sbc.org.br/) format. Feb/2013.
 
 **Publications**
 
