@@ -16,3 +16,5 @@
 [CCN Ping](https://github.com/NDN-Routing/ccnping) - Useful for testing connectivity and for delay measures.
 
 [CCN Traffic](http://wiki.arl.wustl.edu/onl/index.php/CCNx:_traffic_generation) - Tools for traffic generation, using the **_ccndelphi_** and **_ccntraffic_** applications.
+
+[GitHub fast tutorial](http://rogerdudler.github.io/git-guide/) - Simple and fast GitHub tutorial/guide 
