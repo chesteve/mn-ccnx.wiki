@@ -23,7 +23,7 @@ Now, to **Mini-CCNx** itself.
 
 `sudo apt-get install git`
 
-For a fast and simple guide on the GitHub simple, please refer to [GitHub Simple Tutorial](http://rogerdudler.github.io/git-guide/).
+For a fast and simple guide on the GitHub system, please refer to [GitHub Simple Tutorial](http://rogerdudler.github.io/git-guide/).
 
 Now, let's get the source code of **Mini-CCNx**.
 Go to your home directory and use the following command:
