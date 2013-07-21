@@ -6,7 +6,7 @@ If you are NOT using the pre-configured VM, you'll have to install Quagga and OS
 
 Then, change to the ospfn/ directory in the Mini-CCNx installation directory and issue the 
 
- ``miniccnx --testbed
+ ``miniccnx --testbed``
 
  command.
 
@@ -14,6 +14,6 @@ There's an one-minute delay for the experiment to start (related to the underlyi
 
 When you are done, quit Mini-CCN as usual and issue the 
 
-``sudo ./clean.sh
+``sudo ./clean.sh``
 
 command to do the cleanup job.
