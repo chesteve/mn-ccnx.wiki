@@ -9,7 +9,7 @@ This will be a step-by-step guide of how to use **Mini-CCNx**. This tutorial ass
 
 The main executable, **miniccnx**, needs one argument, that is the **Mini-CCNx** configuration file. In this configuration file, you'll specify a lot of things, such as the hosts, routers, the links between them, the apps that will be executed on the hosts, FIB entries and CPU limit for each host/router. This configuration file is a simple text file, so it can be generated with your favorite editor or by your scripts.
 
-Every **Mini-CCNx** configuration file has three sections, namely, _[hosts]_ , _[routers]_ and _[links]_. 
+Every **Mini-CCNx** configuration file has 2 sections, namely, _[nodes]_ and _[links]_. 
 Let's suppose we want to build a topology with 2 hosts ( **h1** and **h2**), and a central CCN router ( **s1** ) between them. That would be something like this:
 
 h1 ---------- s1 ---------- h2
@@ -17,10 +17,9 @@ h1 ---------- s1 ---------- h2
 
 Below there's an example of a **Mini-CCNx** configuration file that represents such topology, plus another extra configuration parameters. 
 
-`[hosts]`  
+`[nodes]`  
 `h1: app1 ccnx:/,s1`  
-`h2: _ cpu=0.1`     
-`[routers]`    
+`h2: _ cpu=0.1`         
 `s1: ccnx:/test,h2`  
 `[links]`  
 `h1:s1 bw=100`  
@@ -28,35 +27,25 @@ Below there's an example of a **Mini-CCNx** configuration file that represents s
 
 Let's check the details of each section and each possible parameter.
 
-##### The _[hosts]_ section
+##### The _[nodes]_ section
 
 Each line in this section represents a host in your topology. Basically, a host is a CCN node that executes an specific application, acting like a client (issuing Interests to the network), a server (responding to Interest with ContentObjects) or both. The syntax of each line is:
 
-`hostName: (appName|_) [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2] ...`
+`hostName: (appName|_) [cpu=<0.00-1.00>][mem=x][cache=x] [ccn_uri1,next_node1] [ccn_uri2,next_node2] ...`
 
 * _hostName_: any string representing the host name. We recommend using h1, h2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
 * _appName_: the name of the application that you want the host to automatically execute when **Mini-CCNx** begins. Please, note that you can start any other applications you want later. If you don't want any applications to be started at all, use the underscore mark. This field is mandatory.
 * _cpu_: this field is optional. If specified, the host will be limited to the percentage of cpu usage specified. If not specified, there will be no CPU limits for the host.
+* _mem_: optional field. If specified, the host will be limited to the percentage of memory usage specified (where x is an integer, representing the memory in KB). If not specified, there will be no memory limits for the host.
+* _cache_: optional field. If specified, the host will be limited to the percentage of cache usage specified (where x is an integer, representing the cache memory in KB). If not specified, there will be no cache limits for the host.
 * _fib entries_: the next entries will be tuples of ccn URIs and the next hop. These will be automatically inserted in the FIB of the host at its creation. They are optional, and you can add as many as you want.
 
 So, in the example the host **h1** will automatically execute app1, will have no CPU limit, and will have a FIB entry saying that the Interests matching the URI ccnx:/ will be forwarded to the node **s1**. 
 Host **h2** has no default app (see the underscore) and will have a CPU limit of 10%. Its FIB will be initially empty.
 
-##### The _[routers]_ section
-
-Each line of this section specifies a router in the topology. The fields are the same as the ones from the [hosts] section, with the exception that routers don't have applications.
-
-`routerName: [cpu=<0.00-1.00>] [ccn_uri1,next_node1] [ccn_uri2,next_node2] ...`
-
-* _routerName_: Same as in [hosts]. We recommend using s1, s2, ... such as in the example for maintaining the Mininet standard. This field is mandatory.
-* _cpu_: Same as in [hosts]
-* _fib entries_: Same as in [hosts]
-
-So, the **s1** router in the example has no CPU limits and a FIB entry that points ccnx:/videos to the **h2** host.  
-
 ##### The _[links]_ section
 
-This section describes the links between the previously created nodes (hosts or routers). 
+This section describes the links between the previously created nodes. 
 The syntax is:
 
 `node1:node2 [bw=<1-1000>] [loss=<0-100>] [delay=<1-1000>ms] `  
@@ -160,11 +149,10 @@ A GUI will open. You can then drag-and-drop routers and hosts to the canvas and 
 This will make a template like this:
 
 
-`[hosts]`  
+`[nodes]`  
 `h1:`  
 `h2:`  
 `h3:`  
-`[routers]`  
 `s4:`  
 `s5:`  
 `[links]`  
