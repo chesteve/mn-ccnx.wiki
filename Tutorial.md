@@ -20,7 +20,7 @@ Below there's an example of a **Mini-CCNx** configuration file that represents s
 `[nodes]`  
 `h1: app1 ccnx:/,s1`  
 `h2: _ cpu=0.1`         
-`s1: ccnx:/test,h2`  
+`s1: _ ccnx:/test,h2`  
 `[links]`  
 `h1:s1 bw=100`  
 `h2:s1 bw=100 loss=1 delay=10ms` 
