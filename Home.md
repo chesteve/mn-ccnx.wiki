@@ -31,4 +31,4 @@ We really believe **Mini-CCNx** will be able to drive new possibilities in CCNx 
 
 ## Contacts
 
-We intend to create a discussion list soon. For now, please contact me via cabral@dca.fee.unicamp.br in case you have any doubts!
+We intend to create a discussion list soon. Please, use the github issue report functionalities and/or contact the main author Carlos Cabral (cabral@dca.fee.unicamp.br) and Prof. Christian Esteve Rothenberg (chesteve@dca.fee.unicamp.br)!
