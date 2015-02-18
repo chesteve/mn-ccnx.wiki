@@ -40,7 +40,7 @@ Pre-requisite packages will be downloaded and installed during the process.
 
 ### Using the pre-configured VM
 
-You can download a pre-configured VM, with ccnx-0.7.0 and **Mini-CCNx** already installed [here](https://dl.dropboxusercontent.com/u/36413901/MiniCCNx.vdi.zip).
+You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://dl.dropboxusercontent.com/u/36413901/MiniCCNx.vdi.zip).
 
 It is in the **vdi** format, and you can use it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
 
