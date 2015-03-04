@@ -40,7 +40,7 @@ Pre-requisite packages will be downloaded and installed during the process.
 
 ### Using the pre-configured VM
 
-You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://dl.dropboxusercontent.com/u/36413901/MiniCCNx.vdi.zip).
+You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://copy.com/yMnizyiob6UDB3jn).
 
 If you have problems with the link above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/XqFPx3Or3nGhtKc), but you will have to add a security exception on your browser.
 
