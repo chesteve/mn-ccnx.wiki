@@ -13,7 +13,9 @@ Basically, you'll need a laptop/desktop with a recent Linux distro (Ubuntu, Fedo
 
 Each node in **Mini-CCNx** will run the official implementation of CCNx. Let's get it.
 
-In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx). To use **Mini-CCNx** you won't need to create the init script as outlined in the prior link. But please, pay attention to the necessary pre-requisite packages, as they are, indeed, necessary.
+In the [Project CCNx](www.ccnx.org) webpage, you'll find all the details for installing the CCNx. See [Installing CCNx](https://www.ccnx.org/wiki/CCNx/InstallingCCNx), or [this](https://xiaoxiaoke.wordpress.com/2014/11/18/ccnx-0-8-2-installation-under-ubuntu-14-04/) alternative source. To use **Mini-CCNx** you won't need to create the init script as outlined in the first link. But please, pay attention to the necessary pre-requisite packages, as they are, indeed, necessary.
+
+The new installation script prompts the user to try to automatically install CCNx 0.8.2 and its dependencies. It should fine, but any problems please refer to the links above.
 
 Now, to **Mini-CCNx** itself.
 
@@ -34,9 +36,9 @@ As result, there will be a directory named _mn-ccnx_ in your home directory, con
 
 Still in your home directory, use the utility install script with the _-fnv_ options:
 
-`sudo ./mn-ccnx/util/install.sh -fnv`
+`sudo ./mn-ccnx/util/install.sh -n`
 
-Pre-requisite packages will be downloaded and installed during the process. 
+Pre-requisite packages will be downloaded and installed during the process, including InfluxDB for storing metrics gathered during experiments and ccnping to test connectivity between CCN hosts.
 
 ### Using the pre-configured VM
 
