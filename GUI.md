@@ -3,6 +3,8 @@
 ***
 Based on miniedit.py, by Bob Lantz, **_miniccnxedit_** is a GUI used to visually generate **Mini-CCNx** template files.
 
+**[UPDATE]** The latest versions of the code also allow the user to run their topologies right out from the GUI, making it easier to conduct several experiments!
+
 ### What is it?
 
 Written in Python, **miniccxedit** uses the [TkInter framework](http://wiki.python.org/moin/TkInter). It is very useful for building small to medium content-oriented topologies, when one needs to have a visual idea of the scenario. 
