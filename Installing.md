@@ -42,9 +42,9 @@ Pre-requisite packages will be downloaded and installed during the process, incl
 
 ### Using the pre-configured VM
 
-You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://copy.com/yMnizyiob6UDB3jn).
+You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://copy.com/H22WHdg0aFA0eNdb) (.zip) and [here] (https://copy.com/T7NJ3QmdUtttnxSa) (.bz2)
 
-If you have problems with the link above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/XqFPx3Or3nGhtKc), but you will have to add a security exception on your browser.
+If you have problems with the links above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/gXYje1K1ir1AXV5), (.bz2) but you will have to add a security exception on your browser.
 
 It is in the **vdi** format, and you can use it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
 
