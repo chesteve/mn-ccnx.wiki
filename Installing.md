@@ -46,7 +46,7 @@ You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already 
 
 If you have problems with the links above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/LV1vGryUQcp3SNp) (.zip) or [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/gXYje1K1ir1AXV5) (.bz2) but you will have to add a security exception on your browser.
 
-It is in the **vdi** format, and you can use it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
+It is in the **.vdi** format, and you can use it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
 
 The username and password are:
 * **username =** user
