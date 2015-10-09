@@ -30,7 +30,7 @@ For a fast and simple guide on the GitHub system, please refer to [GitHub Simple
 Now, let's get the source code of **Mini-CCNx**.
 Go to your home directory and use the following command:
 
-`git clone git://github.com/carlosmscabral/mn-ccnx`
+`git clone git://github.com/chesteve/mn-ccnx`
 
 As result, there will be a directory named _mn-ccnx_ in your home directory, containing all the source code.
 
@@ -44,7 +44,7 @@ Pre-requisite packages will be downloaded and installed during the process, incl
 
 You can download a pre-configured VM, with ccnx-0.8.2 and **Mini-CCNx** already installed [here](https://copy.com/H22WHdg0aFA0eNdb) (.zip) and [here] (https://copy.com/T7NJ3QmdUtttnxSa) (.bz2)
 
-If you have problems with the links above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/gXYje1K1ir1AXV5), (.bz2) but you will have to add a security exception on your browser.
+If you have problems with the links above, you can try [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/LV1vGryUQcp3SNp) (.zip) or [this one] (https://intrig.dca.fee.unicamp.br:8840/owncloud/index.php/s/gXYje1K1ir1AXV5) (.bz2) but you will have to add a security exception on your browser.
 
 It is in the **vdi** format, and you can use it with Oracle VirtualBox (Linux, Windows or MAC). It might work in other virtualization platforms (not tested though).
 
